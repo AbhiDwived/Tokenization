@@ -1,0 +1,21 @@
+{
+  "name": "custom-tokenizer",
+  "version": "1.0.0",
+  "description": "Custom Tokenizer in JavaScript",
+  "main": "src/index.js",
+  "bin": {
+    "custom-tokenizer": "bin/cli.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "cli": "node bin/cli.js",
+    "api": "node src/api.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
